@@ -25,7 +25,7 @@ $ git merge [name_of_your_remote]/develop
 9. Delete a branch on your local file system :
 $ git branch -d [name_of_your_new_branch]
 
-10.To force the deletion of local branch on your file system :
+10. To force the deletion of local branch on your file system :
 $ git branch -D [name_of_your_new_branch]
 
 11. Delete the branch on GitHub :
