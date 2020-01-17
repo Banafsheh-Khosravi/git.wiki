@@ -1,14 +1,14 @@
 1. Before creating a new branch, pull the changes from upstream. Your master needs to be up to date.
 
-$ git pull
+   $ git pull
 
 2. Create the branch on your local machine and switch in this branch :
 
-$ git checkout -b [name_of_your_new_branch]
+  $ git checkout -b [name_of_your_new_branch]
 
 3. Push the branch on GitHub :
 
-$ git push origin [name_of_your_new_branch]
+  $ git push origin [name_of_your_new_branch]
 
 4. list of all branches 
 
