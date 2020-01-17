@@ -31,11 +31,14 @@ $ git branch -D [name_of_your_new_branch]
 11. Delete the branch on GitHub :
 $ git push origin :[name_of_your_new_branch]
 
-12.If you want create a new branch:
+12. If you want create a new branch:
 $ git branch <name_of_your_new_branch>
 
-13. git add .
+13. Initialize a local Git repository
+$ git add .
 
-14. git commit -m "  "
+14. Commit changes
+$ git commit -m "  "
 
-15. git push 
+15. Push changes to remote repository
+$ git push 
